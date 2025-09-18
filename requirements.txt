@@ -1,0 +1,21 @@
+# wsl
+# python3 -m venv wslvenv
+# source wslvenv/bin/activate
+# sudo apt install gcc g++
+#
+# sudo apt install build-essential (to install make)
+#
+# python -m pip install -r requirements.txt
+# streamlit run main.py
+langchain-community 
+streamlit 
+pandas 
+dotenv 
+langchain-text-splitters 
+gpt4all[cuda]
+#llama-cpp-python -C cmake.args="-DGGML_BLAS=ON;-DGGML_BLAS_VENDOR=OpenBLAS"
+#llama-cpp-python
+faiss-cpu
+#faiss-gpu 
+pypdf
+cryptography>=3.1
